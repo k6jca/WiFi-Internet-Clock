@@ -6,3 +6,5 @@ It's a great video.  If an internet WiFi clock project interests you, you really
 Adrian Black's Open-Source code for the ESP32 was invaluable to me.  You can find this code, as well as other very relevant documents, in his GitHub repository, here: https://github.com/misterblack1/HU-058_ESPHome
 
 In the same spirit, please consider the code in my repository and my design modifications to the Hardware to be Open Source, too.
+
+Each version of my code is in a "Claude_"... file.  Look for the one with the largest 6-digit number following "Claude_" -- that number represents the year-month-day that I created it.  At this moment, the file with my latest code is: "Claude_261209_ESP32_WIFICLOCK".
