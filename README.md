@@ -1,0 +1,6 @@
+This repository contains files supporting my Internet Wifi Clock project.  Please see the blogpost here: https://k6jca.blogspot.com/2026/12/an-internet-wifi-clock.html
+
+This project was inspired in large part by the YouTube Clock Project video by Adrian Black.  Please see here: https://www.youtube.com/watch?v=vgfV_IGmhGA
+It's a great video.  If this project interests you, you really should watch it.
+
+Adrian Black's Open-Source code for the ESP32 was invaluable to me.  You can find this code, as well as other very relevant documents, in his GitHub repository, here: https://github.com/misterblack1/HU-058_ESPHome
