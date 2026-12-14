@@ -7,4 +7,6 @@ Adrian Black's Open-Source code for the ESP32 was invaluable to me.  You can fin
 
 In the same spirit, please consider the code in my repository and my design modifications to the Hardware to be Open Source, too.
 
-Each version of my code is in a "Claude_"... file.  Look for the one with the largest 6-digit number following "Claude_" -- that number represents the year-month-day that I created it.  At this moment, the file with my latest code is: "Claude_261209_ESP32_WIFICLOCK".  Each version has a Change Log at the beginning of the file.
+Each version of my firmware is in a "Claude_"... file.  Look for the one with the largest 6-digit number following "Claude_" -- that number represents the year-month-day that I created it.  At this moment, the file with my latest code is: "Claude_261209_ESP32_WIFICLOCK".  
+
+Each firmware version has a Change Log at the beginning of the file.
